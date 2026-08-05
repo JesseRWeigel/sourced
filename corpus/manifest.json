@@ -1,0 +1,8 @@
+{
+  "own_host": "example.com",
+  "allow_bare_urls": true,
+  "sources": {
+    "cea2024": {"title": "China Electricity Council annual review 2024",
+                "url": "https://www.cec.org.cn/annual-2024"}
+  }
+}
